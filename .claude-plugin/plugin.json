@@ -1,0 +1,25 @@
+{
+  "name": "islamify-ai",
+  "displayName": "Islamify.ai",
+  "version": "2.0.9",
+  "description": "Original Arabic Qur'an verses, Medina Mushaf page splits, Hifz twin-verse comparisons, 10 classical Hadith collections, and Islamic scholarly works via Islamify.ai MCP.",
+  "author": {
+    "name": "EMAD gUG",
+    "email": "help@islamify.ai",
+    "url": "https://islamify.ai"
+  },
+  "homepage": "https://platform.islamify.ai",
+  "repository": "https://github.com/Islamify-ai/islamify-claude-plugin",
+  "privacyPolicyUrl": "https://platform.islamify.ai/privacy?lang=en",
+  "icon": ".claude-plugin/icon.png",
+  "license": "MIT",
+  "keywords": [
+    "quran",
+    "mushaf",
+    "hadith",
+    "hifz",
+    "mutashabihat",
+    "islamic-studies",
+    "research"
+  ]
+}
