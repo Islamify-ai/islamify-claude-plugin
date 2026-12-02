@@ -32,7 +32,7 @@ Islamify.ai Platform and MCP (`https://platform.islamify.ai`, `https://mcp.islam
 
 - **What is stored:** Account identity (name, email, optional organization), SHA-256 hashed API keys (plaintext keys are never stored), OAuth 2.1 connection metadata, configured response rules, optional web billing records, and technical call counts (timestamp, tool name, duration, status). **Prompt text and generated answers are not stored in usage telemetry logs.**
 - **Third-party processing:** Network security via Cloudflare; optional web prepaid top-ups via Stripe or PayPal; AI-assisted inference via Google Cloud strictly with **zero AI model training** on user queries. Tool outputs requested by the user are returned to the user's connected Claude client under Anthropic's privacy terms.
-- **Retention periods:** OAuth access tokens expire after **1 hour**, OAuth refresh tokens after **30 days** (or immediately upon Dashboard disconnect), technical usage events are purged after **90 days**, and statutory tax/billing records are retained for **8 years** under German law (§ 147 AO / § 257 HGB).
+- **Retention periods:** OAuth access tokens expire after **30 days**, OAuth refresh tokens after **up to 365 days of inactivity** (or immediately upon Dashboard disconnect), technical usage events are purged after **90 days**, and statutory tax/billing records are retained for **8 years** under German law (§ 147 AO / § 257 HGB).
 - **Full Privacy Policy:** https://platform.islamify.ai/privacy?lang=en
 
 ## Support & Contact
