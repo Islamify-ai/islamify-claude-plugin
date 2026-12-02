@@ -2,7 +2,7 @@
 
 The official **Islamify.ai** plugin bundle for **Claude**, **Claude Cowork**, and **Claude Code**, maintained by non-profit **EMAD gUG (haftungsbeschränkt)** in Munich, Germany.
 
-It pairs the remote **Islamify.ai MCP server** (`https://mcp.islamify.ai/mcp`) with the `islamify-platform` skill so Claude can retrieve verified original Arabic Qur'an verses, exact 604-page Medina Mushaf page splits, Hifz (Mutashabihat) twin-verse comparisons, 10 classical Hadith collections, quote verification checks, and over 4,700 classical and written-licensed Islamic scholarly works directly inside your workspace.
+It pairs the remote **Islamify.ai MCP server** (`https://mcp.islamify.ai/mcp`) with the `islamify-platform` skill so Claude can retrieve verified original Arabic Qur'an verses, exact 604-page Medina Mushaf page splits, Hifz (Mutashabihat) twin-verse comparisons, 10 classical Hadith collections, quote verification checks, and over 5,100 classical and written-licensed Islamic scholarly works directly inside your workspace. With the optional `keys:manage` scope, it can also list, create, update, and permanently revoke your Islamify.ai REST API keys (with explicit two-step confirmation) and set their spending caps.
 
 ## Capabilities & Remote MCP Tools
 
@@ -12,7 +12,7 @@ When connected to `https://mcp.islamify.ai/mcp` via OAuth 2.1 + PKCE (`S256`), t
 - **Hifz Memorization:** `islamify_hifz_helper` (deterministic twin-verse / Mutashabihat comparison and recall guidance).
 - **Hadith & Quote Checks:** `islamify_hadith_search` (10 classical Hadith collections), `islamify_verify_quotes` (canonical Qur'an and Hadith quote checks), and standardized read-only `search` / `fetch` tools.
 - **Classical Scholarly Library & Study:** `islamify_scholarly_sources` (classical public-domain and written-licensed works with book, author, volume, and page citations), `islamify_translate_source` (working translations alongside the original Arabic), and `islamify_ask_verified` (source-grounded educational answers).
-- **Account & Key Management:** `islamify_account_status`, `islamify_manage_api_key`, and `islamify_revoke_api_key` for checking usage allowances or managing Islamify REST API keys on request.
+- **Account & Key Management:** `islamify_account_status`, `islamify_manage_api_key`, and `islamify_revoke_api_key` (two-step confirmation flow) for checking usage allowances or managing Islamify REST API keys and spending caps (with the `keys:manage` scope) on request.
 
 All outputs are intended strictly for education, study, and primary-source research and do not constitute a religious legal ruling (fatwa).
 
