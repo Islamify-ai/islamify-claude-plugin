@@ -6,7 +6,7 @@ It pairs the remote **Islamify.ai MCP server** (`https://mcp.islamify.ai/mcp`) w
 
 ## Capabilities & Remote MCP Tools
 
-When connected to `https://mcp.islamify.ai/mcp` via OAuth 2.1 + PKCE (`S256`), the plugin exposes 13 structured tools plus embedded MCP App source cards rendered in authentic right-to-left Medina Mushaf typography (`DigitalKhatt Madina`) and `IBM Plex Sans Arabic`:
+When connected to `https://mcp.islamify.ai/mcp` via OAuth 2.1 + PKCE (`S256`), the plugin exposes 13 structured tools returning unaltered right-to-left Arabic primary texts alongside multilingual translations directly in Claude's native chat format:
 
 - **Qur'an & Medina Mushaf:** `islamify_quran_lookup` (verses with translations in 10 languages: `de`, `en`, `ar`, `tr`, `bs`, `id`, `ur`, `bn`, `fa`, `fr`) and `islamify_quran_mushaf` (exact 604-page Medina Mushaf pages with optional 2–8 part study splits).
 - **Hifz Memorization:** `islamify_hifz_helper` (deterministic twin-verse / Mutashabihat comparison and recall guidance).
